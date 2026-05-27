@@ -1,27 +1,51 @@
-# PaymentGateWay
+# CAT2020 Online Payment Portal — Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.6.
+Angular web frontend for the Sri Lanka Government Online Payment Portal ([cat2020.lk](https://www.cat2020.lk/)). Handles secure online payments, OTP verification, and digital signatures.
 
-## Development server
+## Overview
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Public-facing payment gateway UI for government property bookings and online payments. Part of the CAT2020 government finance platform developed for the Department of Fiscal Policy, Sri Lanka.
 
-## Code scaffolding
+## Features
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Secure payment flows with OTP verification
+- Digital signature pad integration
+- Session idle timeout handling
+- Device detection
+- Material Design UI with Bootstrap
+- SweetAlert2 notifications
+- Crypto-JS encryption utilities
 
-## Build
+## Tech Stack
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- **Angular 16**
+- **Angular Material** + Bootstrap 5
+- **SweetAlert2**, ngx-spinner, ngx-countdown
+- **crypto-js**, bignumber.js
+- **TypeScript 4.9**
 
-## Running unit tests
+## Getting Started
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+npm install
+npm start
+```
 
-## Running end-to-end tests
+Open [http://localhost:4200](http://localhost:4200).
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Build for production
 
-## Further help
+```bash
+npm run build
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Related Projects
+
+| Repo | Description |
+|------|-------------|
+| [SriLankaGovermentOnlinePaymentPortal-DEV](https://github.com/Kezara666/SriLankaGovermentOnlinePaymentPortal-DEV) | .NET backend API |
+| [project-cat20lk-goverment_mobile](https://github.com/Kezara666/project-cat20lk-goverment_mobile) | Flutter mobile app |
+
+## Author
+
+Kezara Lakshan — [GitHub](https://github.com/Kezara666) · [Portfolio](https://kesara-68dbc.web.app/)
