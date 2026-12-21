@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^16.2.6",
-    "@angular/cli": "^16.2.6",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^16.2.0",
     "@types/crypto-js": "^4.2.2",
     "@types/jasmine": "~4.3.0",
